@@ -1,0 +1,85 @@
+.leaderboard-page {
+  min-height: 100vh;
+}
+
+.leaderboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.leaderboard-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.leaderboard-card.rank-1 {
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.2) 0%, rgba(255, 255, 255, 0.7) 100%);
+}
+
+.leaderboard-card.rank-2 {
+  background: linear-gradient(135deg, rgba(192, 192, 192, 0.2) 0%, rgba(255, 255, 255, 0.7) 100%);
+}
+
+.leaderboard-card.rank-3 {
+  background: linear-gradient(135deg, rgba(205, 127, 50, 0.2) 0%, rgba(255, 255, 255, 0.7) 100%);
+}
+
+.rank-badge {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+}
+
+.user-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.user-level {
+  font-size: 14px;
+  color: #666;
+}
+
+.user-xp {
+  font-size: 24px;
+  font-weight: 700;
+  color: #87CEEB;
+}
+
+@media (max-width: 768px) {
+  .leaderboard-card {
+    flex-wrap: wrap;
+  }
+  
+  .user-xp {
+    font-size: 20px;
+  }
+}
