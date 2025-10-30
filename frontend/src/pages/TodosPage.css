@@ -1,0 +1,91 @@
+.todos-page {
+  min-height: 100vh;
+}
+
+.progress-section {
+  margin-bottom: 32px;
+  padding: 24px;
+}
+
+.progress-section h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.progress-stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.todos-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.todo-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.todo-card.completed {
+  opacity: 0.6;
+}
+
+.todo-card.completed .todo-name {
+  text-decoration: line-through;
+}
+
+.todo-checkbox {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  accent-color: #87CEEB;
+}
+
+.todo-info {
+  flex: 1;
+}
+
+.todo-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.todo-meta {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+}
+
+.todo-priority {
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.todo-xp {
+  color: #FFD700;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .todo-card {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  
+  .todo-meta {
+    flex-direction: column;
+    gap: 4px;
+  }
+}

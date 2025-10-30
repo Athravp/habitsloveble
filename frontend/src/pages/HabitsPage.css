@@ -1,0 +1,106 @@
+.habits-page {
+  min-height: 100vh;
+}
+
+.page-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 20px 40px;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.page-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.page-subtitle {
+  font-family: 'Nunito', sans-serif;
+  font-size: 18px;
+  color: #666;
+}
+
+.ai-suggestions-section {
+  margin-bottom: 32px;
+  padding: 24px;
+  text-align: center;
+}
+
+.ai-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ai-suggestion-result {
+  margin-top: 20px;
+  padding: 20px;
+  background: rgba(135, 206, 235, 0.1);
+  border-radius: 16px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  white-space: pre-line;
+}
+
+.habits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.habit-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.habit-icon {
+  font-size: 48px;
+  text-align: center;
+}
+
+.habit-info {
+  text-align: center;
+}
+
+.habit-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.habit-category {
+  font-size: 14px;
+  color: #666;
+  text-transform: capitalize;
+}
+
+.habit-xp {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  color: #FFD700;
+}
+
+.habit-complete-btn {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 32px;
+  }
+  
+  .habits-grid {
+    grid-template-columns: 1fr;
+  }
+}
